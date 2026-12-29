@@ -43,14 +43,18 @@
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=FF6633)
 ![Metasploit](https://img.shields.io/badge/Metasploit-0d1117?style=flat-square&logo=metasploit&logoColor=2596CD)
 
-**`03` Networking & Scripting**  
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1117?style=flat-square&logoColor=22D3EE)
-![DNS](https://img.shields.io/badge/DNS-0d1117?style=flat-square&logoColor=22D3EE)
-![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-0d1117?style=flat-square&logoColor=22D3EE)
-![Packet Analysis](https://img.shields.io/badge/Packet%20Analysis-0d1117?style=flat-square&logoColor=22D3EE)
-![Bash](https://img.shields.io/badge/Bash%20Scripting-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
+**`03` Networking**  
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1117?style=flat-square&logo=cisco&logoColor=22D3EE)
+![DNS](https://img.shields.io/badge/DNS-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020)
+![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-0d1117?style=flat-square&logo=letsencrypt&logoColor=22D3EE)
+![Packet Analysis](https://img.shields.io/badge/Packet%20Analysis-0d1117?style=flat-square&logo=wireshark&logoColor=1679A7)
+![Network Scanning](https://img.shields.io/badge/Network%20Scanning-0d1117?style=flat-square&logo=nmap&logoColor=22D3EE)
 
-**`04` Platforms & Practice**  
+**`04` Scripting**  
+![Bash](https://img.shields.io/badge/Bash%20Scripting-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![Linux CLI](https://img.shields.io/badge/Linux%20CLI-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
+
+**`05` Platforms & Practice**  
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-0d1117?style=flat-square&logo=tryhackme&logoColor=C51162)
 ![PortSwigger](https://img.shields.io/badge/PortSwigger%20Academy-0d1117?style=flat-square&logo=portswigger&logoColor=FF6633)
 
