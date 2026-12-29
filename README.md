@@ -1,37 +1,31 @@
-<div align="center">
+# Hi, I'm Himanshu Prajapati
 
-# Hi, I'm Himanshu Prajapati 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1300&color=22D3EE&vCenter=true&width=640&height=30&lines=%3E_Cybersecurity+Student+%7C+Security+Research;%3E_Web+Security+%C2%B7+Networking+%C2%B7+System+Internals;%3E_Linux+%C2%B7+Windows+%C2%B7+Hands-On+Lab+Testing;%3E_Open+to+Cybersecurity+Internships" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&height=30&lines=BCA+3rd+Year+%E2%80%A2+Cybersecurity+Student;Red+Teaming+%E2%80%A2+Web+Security+%E2%80%A2+Networking;Hands-On+Labs+on+TryHackMe+%26+PortSwigger;Open+to+Cybersecurity+Internships" alt="Typing SVG" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/himanshu-prajapati-81ba45402/">
-  <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://tryhackme.com/p/himanshu54154">
-  <img src="https://img.shields.io/badge/-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-</a>
-<a href="mailto:himanshu54154@gmail.com">
-  <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=himanshu-cybersec&label=Views&color=0d1117&style=for-the-badge" alt="Profile Views" />
-
-</div>
+<p align="left">
+  <a href="https://www.linkedin.com/in/himanshu-prajapati-81ba45402/">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://tryhackme.com/p/himanshu54154">
+    <img src="https://img.shields.io/badge/-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  </a>
+  <a href="mailto:himanshu54154@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=himanshu-cybersec&label=Views&color=0d1117&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
 ## About Me
 
-| | |
-| :--- | :--- |
-| 🎓 **Education** | BCA 3rd Year · **MDU Rohtak** |
-| 📍 **Location** | Rohtak, Haryana, India |
-| 🎯 **Focus** | Red Teaming · Web Security · Networking |
-| 🧪 **Practice** | TryHackMe · PortSwigger Academy |
-| 🛠️ **Stack** | Linux · Windows · Bash · Burp Suite · Nmap · Wireshark · Metasploit |
-| 🔬 **Research** | Malware Behavior Analysis *(Educational & Defensive)* |
-| 💼 **Status** | **Open to Cybersecurity Internships** *(Remote / Hybrid / On-site)* |
+**BCA 3rd Year · MDU Rohtak** | Rohtak, Haryana, India — building practical skills across **Cybersecurity**.
+
+- `//` **Focus** — Web Security, Networking, Linux/Windows & Red/Blue fundamentals
+- `//` **Labs** — Active on TryHackMe & PortSwigger Web Security Academy
+- `//` **Toolkit** — Bash, Nmap, Wireshark, Burp Suite & Metasploit *(authorized labs)*
+- `//` **Research** — Exploring system behavior, analysis & defensive security concepts
+- `//` **Availability** — Open to Cybersecurity Internships *(Remote / Hybrid / On-site)*
 
 ---
 
