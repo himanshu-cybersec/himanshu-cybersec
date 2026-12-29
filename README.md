@@ -58,6 +58,12 @@ I'm a **BCA 3rd Year student** at **Maharshi Dayanand University (MDU), Rohtak**
 
 ---
 
+## Featured Case Study
+
+- **[windows-remote-admin-research](https://github.com/himanshu-cybersec/windows-remote-admin-research)** — 1-month modular C++ Windows lab project case study & Blue Team detection guide *(Sysmon, Windows Event Logs, Wireshark — source code & binaries kept private)*
+
+---
+
 ## GitHub Stats
 
 <div align="center">
