@@ -31,28 +31,28 @@
 
 ## Technical Skills & Tools
 
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Operating Systems** | Linux (Kali Linux, Parrot OS, Ubuntu), Windows |
-| **Networking** | Fundamentals & Advanced Networking (TCP/IP, DNS, HTTP/HTTPS, Packet Analysis) |
-| **Web Security** | PortSwigger Web Security Academy *(In Progress)* |
-| **Scripting** | Bash |
-| **Security Tools** | Nmap, Wireshark, Burp Suite, Metasploit |
-| **Platforms** | TryHackMe, PortSwigger |
+**`01` Operating Systems**  
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=22D3EE)
+![Parrot OS](https://img.shields.io/badge/Parrot%20OS-0d1117?style=flat-square&logo=parrotsecurity&logoColor=22D3EE)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0d1117?style=flat-square&logo=ubuntu&logoColor=E95420)
+![Windows](https://img.shields.io/badge/Windows-0d1117?style=flat-square&logo=windows&logoColor=0078D6)
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Parrot%20OS-15E0ED?style=flat-square&logo=parrotsecurity&logoColor=black" alt="Parrot OS" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-  <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=flat-square&logo=portswigger&logoColor=white" alt="PortSwigger" />
-</p>
+**`02` Security Tools**  
+![Nmap](https://img.shields.io/badge/Nmap-0d1117?style=flat-square&logo=nmap&logoColor=22D3EE)
+![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=1679A7)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=FF6633)
+![Metasploit](https://img.shields.io/badge/Metasploit-0d1117?style=flat-square&logo=metasploit&logoColor=2596CD)
+
+**`03` Networking & Scripting**  
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1117?style=flat-square&logoColor=22D3EE)
+![DNS](https://img.shields.io/badge/DNS-0d1117?style=flat-square&logoColor=22D3EE)
+![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-0d1117?style=flat-square&logoColor=22D3EE)
+![Packet Analysis](https://img.shields.io/badge/Packet%20Analysis-0d1117?style=flat-square&logoColor=22D3EE)
+![Bash](https://img.shields.io/badge/Bash%20Scripting-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
+
+**`04` Platforms & Practice**  
+![TryHackMe](https://img.shields.io/badge/TryHackMe-0d1117?style=flat-square&logo=tryhackme&logoColor=C51162)
+![PortSwigger](https://img.shields.io/badge/PortSwigger%20Academy-0d1117?style=flat-square&logo=portswigger&logoColor=FF6633)
 
 ---
 
