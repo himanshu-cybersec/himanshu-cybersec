@@ -1,4 +1,4 @@
-# Hi, I'm Himanshu Prajapati
+# Hi, I'm Himanshu 
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1300&color=22D3EE&vCenter=true&width=640&height=30&lines=%3E_Cybersecurity+Student+%7C+Security+Research;%3E_Web+Security+%C2%B7+Networking+%C2%B7+System+Internals;%3E_Linux+%C2%B7+Windows+%C2%B7+Hands-On+Lab+Testing;%3E_Open+to+Cybersecurity+Internships" alt="Typing SVG" />
 
