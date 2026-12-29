@@ -32,16 +32,17 @@ I'm a **BCA 3rd Year student** at **Maharshi Dayanand University (MDU), Rohtak**
 
 | Category | Skills & Tools |
 | :--- | :--- |
-| **Operating Systems** | Linux (Kali, Ubuntu), Windows |
-| **Networking** | TCP/IP, DNS, HTTP/HTTPS, Ports & Protocols, Packet Analysis |
-| **Web Security** | PortSwigger Web Security Academy, OWASP Top 10, Request/Response Analysis |
+| **Operating Systems** | Linux (Kali Linux, Parrot OS, Ubuntu), Windows |
+| **Networking** | Fundamentals & Advanced Networking (TCP/IP, DNS, HTTP/HTTPS, Packet Analysis) |
+| **Web Security** | PortSwigger Web Security Academy *(In Progress)* |
 | **Scripting** | Bash |
 | **Security Tools** | Nmap, Wireshark, Burp Suite, Metasploit |
-| **Platforms** | TryHackMe, PortSwigger, Git & GitHub |
+| **Platforms** | TryHackMe, PortSwigger |
 
 <p align="left">
   <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Parrot%20OS-15E0ED?style=flat-square&logo=parrotsecurity&logoColor=black" alt="Parrot OS" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
