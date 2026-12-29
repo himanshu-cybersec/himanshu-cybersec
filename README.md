@@ -1,15 +1,15 @@
-# Hi, I'm Himanshu 👋
+# Hi, I'm Himanshu Prajapati 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=00C896&center=true&vCenter=true&width=640&lines=Cybersecurity+Student;TryHackMe+%C2%B7+PortSwigger+%C2%B7+Linux+%26+Networking;Web+Security+%26+Defensive+Research;Open+to+Cybersecurity+Internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=00C896&center=true&vCenter=true&width=680&lines=BCA+3rd+Year+%7C+Cybersecurity+Student;Red+Team+%C2%B7+Web+Security+%C2%B7+Networking;TryHackMe+%C2%B7+PortSwigger+%C2%B7+Hands-On+Labs;Open+to+Cybersecurity+Internships" alt="Typing SVG" />
 </div>
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/himanshu-prajapati-81ba45402/">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:himanshu54154@gmail.com">
     <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/himanshu-cybersec">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=himanshu-cybersec&label=Views&color=0d1117&style=for-the-badge" alt="Profile Views" />
 </div>
@@ -18,13 +18,13 @@
 
 ## About Me
 
-I'm a **Cybersecurity Student** focused on building strong, hands-on fundamentals across **Linux, Windows, Networking, Web Application Security, and Bash scripting**.
+I'm a **BCA 3rd Year student** at **Maharshi Dayanand University (MDU), Rohtak**, based in **Rohtak, Haryana, India**, building hands-on skills in **Cybersecurity**.
 
-- Studying real-world security concepts through **TryHackMe** and **PortSwigger Web Security Academy**
-- Working with core tools like **Wireshark, Burp Suite, Nmap, and Metasploit** in authorized lab environments
-- Exploring **malware behavior research** from an educational and defensive perspective
-- Currently documenting my labs, notes, and projects openly on GitHub
-- **Actively open to Cybersecurity Internship opportunities**
+- Exploring **Web Application Security, Network Security, and Red Teaming fundamentals**
+- Practicing regularly on **TryHackMe** and **PortSwigger Web Security Academy**
+- Working with **Linux, Windows, Bash scripting, Wireshark, Burp Suite, Nmap, and Metasploit** in authorized labs
+- Studying **malware behavior analysis** from an educational and defensive perspective
+- **Open to Cybersecurity Internships** (Remote / Hybrid / On-site)
 
 ---
 
@@ -51,14 +51,6 @@ I'm a **Cybersecurity Student** focused on building strong, hands-on fundamental
   <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=flat-square&logo=portswigger&logoColor=white" alt="PortSwigger" />
 </p>
-
----
-
-## Learning Focus & Portfolio Plan
-
-- **Lab Documentation:** Clean methodology writeups from TryHackMe & PortSwigger rooms
-- **Fundamentals & Cheat Sheets:** Linux, Bash scripting, Networking, Nmap & Wireshark notes
-- **Defensive Research:** Educational malware behavior summaries, IOCs, and remediation notes *(no live payloads)*
 
 ---
 
