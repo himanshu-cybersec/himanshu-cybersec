@@ -43,12 +43,14 @@
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=FF6633)
 ![Metasploit](https://img.shields.io/badge/Metasploit-0d1117?style=flat-square&logo=metasploit&logoColor=2596CD)
 
-**`03` Networking**  
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1117?style=flat-square&logo=cisco&logoColor=22D3EE)
-![DNS](https://img.shields.io/badge/DNS-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020)
-![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-0d1117?style=flat-square&logo=letsencrypt&logoColor=22D3EE)
+**`03` Networking** *(Fundamentals → Advanced · Completed)*  
+![OSI & TCP/IP](https://img.shields.io/badge/OSI%20%26%20TCP%2FIP-0d1117?style=flat-square&logo=cisco&logoColor=22D3EE)
+![Subnetting & Routing](https://img.shields.io/badge/Subnetting%20%26%20Routing-0d1117?style=flat-square&logo=cisco&logoColor=22D3EE)
+![Switching & VLANs](https://img.shields.io/badge/Switching%20%26%20VLANs-0d1117?style=flat-square&logo=cisco&logoColor=22D3EE)
+![DNS / DHCP / NAT](https://img.shields.io/badge/DNS%20%C2%B7%20DHCP%20%C2%B7%20NAT-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020)
+![HTTP/HTTPS & TLS](https://img.shields.io/badge/HTTP%2FHTTPS%20%26%20TLS-0d1117?style=flat-square&logo=letsencrypt&logoColor=22D3EE)
+![Firewalls & ACLs](https://img.shields.io/badge/Firewalls%20%26%20ACLs-0d1117?style=flat-square&logo=fortinet&logoColor=EE3124)
 ![Packet Analysis](https://img.shields.io/badge/Packet%20Analysis-0d1117?style=flat-square&logo=wireshark&logoColor=1679A7)
-![Network Scanning](https://img.shields.io/badge/Network%20Scanning-0d1117?style=flat-square&logo=nmap&logoColor=22D3EE)
 
 **`04` Scripting**  
 ![Bash](https://img.shields.io/badge/Bash%20Scripting-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
